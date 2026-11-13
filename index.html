@@ -1,0 +1,844 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b13">
+  <meta name="description" content="Mena Ibeku — software engineer, researcher, and builder creating technology with meaningful human impact.">
+  <meta property="og:title" content="Mena Ibeku | Software Engineer & Builder">
+  <meta property="og:description" content="Building intelligent systems. Creating human impact.">
+
+  <title>Mena Ibeku | Software Engineer & Builder</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- Background effects -->
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">
+        <span class="brand-icon">M<span class="accent">.</span></span>
+        <span class="brand-name">MENA IBEKU</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-controls="nav-links" aria-expanded="false">☰</button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#personal">Beyond Code</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <a class="nav-cta" href="mailto:mena.ibeks@gmail.com">
+        Say hello <span>↗</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ======================================
+         HERO
+    ====================================== -->
+    <section id="home" class="hero wrap">
+      <div class="hero-copy reveal">
+        <div class="eyebrow">
+          <span class="live-dot"></span>
+          SOFTWARE ENGINEER · RESEARCHER · BUILDER
+        </div>
+
+        <div class="hero-overline">
+          HELLO WORLD, I'M MENA <span class="accent">↘</span>
+        </div>
+
+        <h1>
+          Building intelligent systems<span class="accent">.</span>
+          <br>
+          <span class="gradient-text">Creating human impact.</span>
+        </h1>
+
+        <p class="hero-description">
+          I'm <strong>Mena Ibeku</strong> — a software engineer, applied AI
+          explorer, and builder who believes the best technology doesn't
+          just work. <em>It makes people's lives better.</em>
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">
+            Explore my work <span>↗</span>
+          </a>
+          <a class="button secondary" href="assets/Mena_Ibeku_Resume.pdf" target="_blank" rel="noopener">
+            View résumé <span>↗</span>
+          </a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com/MenaIbeku" target="_blank" rel="noopener">GITHUB ↗</a>
+          <span class="tiny-divider"></span>
+          <a href="https://www.linkedin.com/in/menaibeku/" target="_blank" rel="noopener">LINKEDIN ↗</a>
+          <span class="tiny-divider"></span>
+          <a href="mailto:mena.ibeks@gmail.com">EMAIL ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Decorative technology visualization">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="orb-core">
+          <div class="orb-inner">MI<span>_</span></div>
+        </div>
+
+        <div class="floating-chip chip-top">
+          <span class="chip-indicator"></span> SYSTEMS ONLINE
+        </div>
+        <div class="floating-chip chip-bottom">
+          <span class="accent">01 /</span> ENGINEER FOR IMPACT
+        </div>
+
+        <div class="orbit-point point-a"></div>
+        <div class="orbit-point point-b"></div>
+        <div class="visual-caption">// CURIOSITY → CODE → IMPACT</div>
+      </div>
+
+      <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <!-- ======================================
+         HIGHLIGHTS
+    ====================================== -->
+    <section class="metrics-section">
+      <div class="wrap metrics">
+        <div class="metric">
+          <strong>02<span>×</span></strong>
+          <small>AMAZON SWE INTERNSHIPS</small>
+        </div>
+        <div class="metric">
+          <strong>20K<span>+</span></strong>
+          <small>WEEKLY GENCAST AUDIENCE</small>
+        </div>
+        <div class="metric">
+          <strong>87K<span>+</span></strong>
+          <small>DATA POINTS MODELED</small>
+        </div>
+        <div class="metric">
+          <strong>3.9<span>/4</span></strong>
+          <small>UMASS AMHERST GPA</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================
+         ABOUT ME
+    ====================================== -->
+    <section id="about" class="section wrap">
+      <div class="section-heading reveal">
+        <span class="section-number">01 / ABOUT ME</span>
+        <h2>More than code<span class="accent">.</span></h2>
+        <p>The story and values behind what I build.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="portrait-frame reveal">
+          <img
+            src="assets/profile.jpg"
+            alt="Portrait of Mena Ibeku"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+          >
+          <div class="portrait-placeholder">
+            <span>YOUR PHOTO<br>GOES HERE</span>
+            <small>assets/profile.jpg</small>
+          </div>
+          <div class="portrait-corner">
+            MENA IBEKU <span>↗</span>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <div class="quote-mark">“</div>
+          <h3>
+            I want to build things that
+            <span class="accent">matter to people.</span>
+          </h3>
+
+          <p>
+            Growing up in Nigeria shaped how I see technology:
+            as a way to bridge gaps, expand access, and create opportunity.
+            Coming to the United States to study gave me the chance
+            to turn that conviction into something tangible.
+          </p>
+
+          <p>
+            I'm studying Informatics with a Data Science concentration
+            and a Business Administration minor at
+            <strong>UMass Amherst</strong>.
+            From building customer-facing software at Amazon to
+            exploring machine learning for energy efficiency and
+            robotics for accessibility, I'm driven by the same question:
+            <strong>Who does this help?</strong>
+          </p>
+
+          <p>
+            I'm most energized by the intersection of
+            <strong>software engineering, applied AI, and product thinking</strong>
+            — taking complex ideas and shipping experiences that feel
+            simple, useful, and human.
+          </p>
+
+          <div class="about-tags">
+            <span>📍 UMass Amherst</span>
+            <span>🌍 Nigeria → United States</span>
+            <span>🎓 Class of 2027</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================
+         EXPERIENCE
+    ====================================== -->
+    <section id="experience" class="section section-alt">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <span class="section-number">02 / EXPERIENCE</span>
+          <h2>Where I've built<span class="accent">.</span></h2>
+          <p>Real systems. Real problems. Real people.</p>
+        </div>
+
+        <div class="timeline">
+
+          <!-- Amazon GenCAST -->
+          <article class="timeline-item reveal">
+            <div class="timeline-date">JUN — AUG 2026</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="mini-label">SOFTWARE ENGINEERING INTERN</span>
+              <h3>Amazon <span class="muted">/ Alexa GenCAST</span></h3>
+              <p>
+                Built multilingual, synchronized subtitles for AI-generated
+                podcasts, integrating LLM-generated dialogue with text-to-speech
+                output. Designed timing estimation, sentence-aware segmentation,
+                speaker labeling, and auto-scrolling captions to improve accessibility.
+              </p>
+              <div class="pills">
+                <span>Java</span><span>Gen AI</span>
+                <span>AWS SageMaker</span><span>Accessibility</span><span>TTS</span>
+                <span>NLP</span><span>LLM</span>
+              </div>
+              <div class="impact-line">
+                ↗ <strong>Impact:</strong> Improved accessibility for a podcast
+                experience serving 20K+ weekly listeners, supported by
+                1,700+ automated regression tests.
+              </div>
+            </div>
+          </article>
+
+          <!-- Amazon Alexa Music -->
+          <article class="timeline-item reveal">
+            <div class="timeline-date">MAY — AUG 2025</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="mini-label">SOFTWARE ENGINEERING INTERN</span>
+              <h3>Amazon <span class="muted">/ Alexa Music</span></h3>
+              <p>
+                Developed a customizable background image experience for
+                Alexa Music, connecting React interfaces to Java services
+                and AWS media delivery infrastructure.
+              </p>
+              <div class="pills">
+                <span>React</span><span>Java</span><span>AWS S3</span>
+                <span>CloudFront</span><span>CloudWatch</span>
+              </div>
+              <div class="impact-line">
+                ↗ <strong>Impact:</strong> Supported personalization at scale,
+                with a reported 15% increase in feature engagement during beta testing.
+              </div>
+            </div>
+          </article>
+
+          <!-- Cranberry Station -->
+          <article class="timeline-item reveal">
+            <div class="timeline-date">UMASS RESEARCH</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="mini-label">DATA ANALYTICS RESEARCH INTERN</span>
+              <h3>UMass Cranberry Station</h3>
+              <p>
+                Applied data analysis and research methods to agricultural
+                datasets, helping investigate patterns and insights relevant
+                to cranberry research and decision-making.
+              </p>
+              <div class="pills">
+                <span>Data Analytics</span><span>Research</span>
+                <span>Data Visualization</span><span>Agriculture</span>
+              </div>
+              <div class="impact-line">
+                ↗ <strong>Purpose:</strong> Use data to support practical
+                agricultural research and better-informed decisions.
+              </div>
+            </div>
+          </article>
+
+          <!-- DARoSLab -->
+          <article class="timeline-item reveal">
+            <div class="timeline-date">SEP 2024 — MAY 2025</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="mini-label">UNDERGRADUATE RESEARCHER</span>
+              <h3>DARoSLab <span class="muted">/ UMass Amherst</span></h3>
+              <p>
+                Contributed to an autonomous quadruped guide-dog research project
+                for people with visual impairments, including navigation,
+                data collection and annotation, simulation domain randomization,
+                and reinforcement learning.
+              </p>
+              <div class="pills">
+                <span>Robotics</span><span>Reinforcement Learning</span>
+                <span>Simulation</span><span>Computer Vision</span>
+              </div>
+              <div class="impact-line">
+                ↗ <strong>Purpose:</strong> Explore assistive autonomy
+                that could make everyday navigation more accessible.
+              </div>
+              <a class="research-link" href="assets/daros-poster.pdf" target="_blank" rel="noopener">
+                View Research Poster ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- iCons -->
+          <article class="timeline-item reveal">
+            <div class="timeline-date">JAN — MAY 2025</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="mini-label">RESEARCH FELLOW</span>
+              <h3>iCons <span class="muted">/ UMass Amherst</span></h3>
+              <p>
+                Developed Random Forest and LSTM models using 87,000+
+                hourly energy and weather observations to identify
+                peak electricity demand and inform smarter campus
+                energy management.
+              </p>
+              <div class="pills">
+                <span>Python</span><span>Machine Learning</span>
+                <span>LSTM</span><span>Time Series</span>
+              </div>
+              <div class="impact-line">
+                ↗ <strong>Purpose:</strong> Help reduce energy waste,
+                costs, and emissions through better predictions.
+              </div>
+              <a class="research-link" href="assets/icons-poster.pdf" target="_blank" rel="noopener">
+                View Research Poster ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- NCTDR -->
+          <article class="timeline-item reveal">
+            <div class="timeline-date">SEP 2023 — JAN 2024</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="mini-label">FULL STACK DEVELOPMENT INTERN</span>
+              <h3>National Center for Technology and Dispute Resolution</h3>
+              <p>
+                Used Flutter to develop and improve a disaster response
+                application for medical responders. Implemented features
+                that enhanced communication efficiency in low-connectivity
+                areas by over 10%, integrated geolocation services to identify
+                support hotspots, and supported security-focused community
+                resilience applications.
+              </p>
+              <div class="pills">
+                <span>Flutter</span><span>Full Stack</span>
+                <span>Geolocation</span><span>Mobile Development</span>
+              </div>
+              <div class="impact-line">
+                ↗ <strong>Impact:</strong> Improved communication and
+                coordination in challenging disaster response environments.
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================
+         PROJECTS
+    ====================================== -->
+    <section id="projects" class="section wrap">
+      <div class="section-heading reveal">
+        <span class="section-number">03 / SELECTED WORK</span>
+        <h2>Ideas into reality<span class="accent">.</span></h2>
+        <p>Projects, experiments, and ideas I've brought to life.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- GenCAST -->
+        <article class="project-card reveal">
+          <div class="project-art art-speech">
+            <div class="art-grid"></div>
+            <div class="waveform" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i>
+            </div>
+            <div class="art-label">SPEECH ↔ TEXT ALIGNMENT</div>
+          </div>
+          <div class="project-info">
+            <span class="project-kicker">01 / SPEECH AI</span>
+            <h3>Making AI-generated audio accessible</h3>
+            <p>
+              Sentence-aware, multilingual subtitle synchronization
+              for AI-generated podcasts, combining speech technology
+              with thoughtful user experience.
+            </p>
+            <div class="pills">
+              <span>Java</span><span>Speech AI</span><span>Accessibility</span>
+            </div>
+            <div class="project-footer">PRODUCTION EXPERIENCE <span>↗</span></div>
+          </div>
+        </article>
+
+        <!-- DARoSLab -->
+        <article class="project-card reveal">
+          <div class="project-art art-robot">
+            <div class="robot-diagram">
+              <span class="robot-head">◈</span>
+              <span class="robot-body">▰</span>
+              <span class="robot-legs">╱ ╲ ╱ ╲</span>
+            </div>
+            <div class="art-label">AUTONOMY / ASSISTIVE TECH</div>
+          </div>
+          <div class="project-info">
+            <span class="project-kicker">02 / ROBOTICS RESEARCH</span>
+            <h3>A guide dog, reimagined</h3>
+            <p>
+              Research exploring autonomous quadruped navigation,
+              reinforcement learning, and assistive technology
+              for greater mobility and independence.
+            </p>
+            <div class="pills">
+              <span>Robotics</span><span>RL</span><span>Simulation</span>
+            </div>
+            <a class="project-footer link-footer" href="assets/daros-poster.pdf" target="_blank" rel="noopener">
+              VIEW RESEARCH POSTER <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- iCons -->
+        <article class="project-card reveal">
+          <div class="project-art art-energy">
+            <svg viewBox="0 0 400 160" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="energy-gradient" x1="0" y1="0" x2="1" y2="0">
+                  <stop stop-color="#50e4c6"/>
+                  <stop offset="1" stop-color="#8b77ff"/>
+                </linearGradient>
+              </defs>
+              <path d="M0 135 L45 115 L80 122 L120 80 L155 102 L190 48 L230 75 L270 30 L305 57 L350 12 L400 33"
+                    fill="none" stroke="url(#energy-gradient)" stroke-width="3"/>
+              <path d="M0 135 L45 115 L80 122 L120 80 L155 102 L190 48 L230 75 L270 30 L305 57 L350 12 L400 33 L400 160 L0 160Z"
+                    fill="#50e4c6" opacity=".06"/>
+            </svg>
+            <div class="art-label">FORECASTING / SUSTAINABILITY</div>
+          </div>
+          <div class="project-info">
+            <span class="project-kicker">03 / APPLIED MACHINE LEARNING</span>
+            <h3>Predicting energy demand</h3>
+            <p>
+              Using 87K+ observations and machine learning models
+              to forecast peak electricity usage and uncover
+              opportunities for energy efficiency.
+            </p>
+            <div class="pills">
+              <span>Python</span><span>LSTM</span><span>Random Forest</span>
+            </div>
+            <a class="project-footer link-footer" href="assets/icons-poster.pdf" target="_blank" rel="noopener">
+              VIEW RESEARCH POSTER <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Study Space Finder -->
+        <article class="project-card reveal">
+          <div class="project-art art-study">
+            <div class="mock-ui">
+              <div class="mock-header">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mock-title">FIND YOUR SPACE_</div>
+              <div class="mock-row"><span>LIBRARY</span><b>AVAILABLE</b></div>
+              <div class="mock-row"><span>STUDY LOUNGE</span><b>AVAILABLE</b></div>
+              <div class="mock-row"><span>QUIET ROOM</span><b>EXPLORE ↗</b></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-kicker">04 / FULL-STACK DEVELOPMENT</span>
+            <h3>Study Space Finder</h3>
+            <p>
+              A campus study-space discovery app built with layered
+              services, MongoDB integration, automated testing,
+              and accessibility improvements.
+            </p>
+            <div class="pills">
+              <span>JavaScript</span><span>MongoDB</span>
+              <span>Jest</span><span>HTMX</span>
+            </div>
+            <a class="project-footer link-footer" href="https://github.com/MenaIbeku/326project" target="_blank" rel="noopener">
+              VIEW CODE <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Kapok -->
+        <article class="project-card reveal">
+          <div class="project-art art-kapok">
+            <div class="map-visual">
+              <div class="map-ring"></div>
+              <div class="map-ring two"></div>
+              <div class="map-pin">✦</div>
+            </div>
+            <div class="art-label">CONNECTIVITY / RESILIENCE</div>
+          </div>
+          <div class="project-info">
+            <span class="project-kicker">05 / MOBILE DEVELOPMENT</span>
+            <h3>Kapok — connecting communities</h3>
+            <p>
+              A Flutter-based disaster response application concept
+              focused on communication in low-network environments,
+              geolocation, and community resilience.
+            </p>
+            <div class="pills">
+              <span>Flutter</span><span>Mobile</span><span>Geolocation</span>
+            </div>
+            <div class="project-footer">APPLICATION PROJECT <span>↗</span></div>
+          </div>
+        </article>
+
+        <!-- Wearable Data -->
+        <article class="project-card reveal">
+          <div class="project-art art-calorie">
+            <div class="calorie-visual">
+              <span>DATA → INSIGHT</span>
+              <div class="data-bars">
+                <i></i><i></i><i></i><i></i>
+                <i></i><i></i><i></i>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-kicker">06 / DATA SCIENCE</span>
+            <h3>Wearable data, useful insights</h3>
+            <p>
+              Statistical modeling of calorie expenditure using
+              regression and K-nearest neighbors, including
+              preprocessing, analysis, and evaluation.
+            </p>
+            <div class="pills">
+              <span>Python</span><span>KNN</span><span>Regression</span>
+            </div>
+            <div class="project-footer">ACADEMIC PROJECT <span>↗</span></div>
+          </div>
+        </article>
+
+        <!-- Restaurant Ordering System -->
+        <article class="project-card reveal">
+          <div class="project-art art-code">
+            <div class="code-visual">
+              <span class="code-comment">// ORDER MANAGEMENT</span>
+              <span><b>const</b> order = {</span>
+              <span>&nbsp;&nbsp;items: cart,</span>
+              <span>&nbsp;&nbsp;status: <em>"confirmed"</em></span>
+              <span>};</span>
+              <span class="code-comment">// READY TO SERVE ✓</span>
+            </div>
+            <div class="art-label">APPLICATION DEVELOPMENT</div>
+          </div>
+          <div class="project-info">
+            <span class="project-kicker">07 / SOFTWARE DEVELOPMENT</span>
+            <h3>Restaurant Ordering System</h3>
+            <p>
+              An application exploring restaurant ordering workflows,
+              order management, and the design of software that
+              supports everyday operations.
+            </p>
+            <div class="pills">
+              <span>Application Design</span><span>Programming</span>
+              <span>Problem Solving</span>
+            </div>
+            <div class="project-footer">PERSONAL PROJECT <span>↗</span></div>
+          </div>
+        </article>
+
+        <!-- Vending Machine -->
+        <article class="project-card reveal">
+          <div class="project-art art-vending">
+            <div class="vending-machine">
+              <div class="vending-title">VEND.EXE</div>
+              <div class="vending-items">
+                <span>01</span><span>02</span><span>03</span>
+                <span>04</span><span>05</span><span>06</span>
+              </div>
+              <div class="vending-status">SELECT ITEM ▸</div>
+            </div>
+            <div class="art-label">SYSTEMS / STATE MANAGEMENT</div>
+          </div>
+          <div class="project-info">
+            <span class="project-kicker">08 / SOFTWARE DESIGN</span>
+            <h3>Vending Machine Model</h3>
+            <p>
+              A software model exploring transaction flows,
+              item selection, state transitions, and
+              reliable application behavior.
+            </p>
+            <div class="pills">
+              <span>Logic</span><span>State Management</span>
+              <span>Software Design</span>
+            </div>
+            <div class="project-footer">PERSONAL PROJECT <span>↗</span></div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="project-note">
+        Curious about the engineering behind a project?
+        <a href="mailto:mena.ibeks@gmail.com">I'd love to talk about it ↗</a>
+      </p>
+    </section>
+
+    <!-- ======================================
+         SKILLS
+    ====================================== -->
+    <section id="skills" class="section section-alt">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <span class="section-number">04 / MY TOOLKIT</span>
+          <h2>What I work with<span class="accent">.</span></h2>
+          <p>Tools are the means. Impact is the goal.</p>
+        </div>
+
+        <div class="skills-grid reveal">
+          <div class="skill-group">
+            <span class="skill-number">01</span>
+            <h3>Software engineering</h3>
+            <p>Java · Python · JavaScript · C · SQL · React · Node.js · REST APIs · Jest</p>
+          </div>
+          <div class="skill-group">
+            <span class="skill-number">02</span>
+            <h3>AI & data</h3>
+            <p>Machine Learning · PyTorch · Deep Learning · Reinforcement Learning · LSTM · scikit-learn · pandas</p>
+          </div>
+          <div class="skill-group">
+            <span class="skill-number">03</span>
+            <h3>Cloud & systems</h3>
+            <p>AWS · SageMaker · S3 · CloudFront · CloudWatch · MongoDB · Git · Testing</p>
+          </div>
+          <div class="skill-group">
+            <span class="skill-number">04</span>
+            <h3>Product mindset</h3>
+            <p>Customer empathy · Technical design · Cross-team collaboration · Accessibility · Iteration · Leadership</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================
+         LEADERSHIP
+    ====================================== -->
+    <section id="leadership" class="section wrap">
+      <div class="section-heading reveal">
+        <span class="section-number">05 / COMMUNITY & LEADERSHIP</span>
+        <h2>Impact is a team sport<span class="accent">.</span></h2>
+        <p>Engineering is one way I build. Community is another.</p>
+      </div>
+
+      <div class="community-grid">
+        <article class="community-card reveal">
+          <span class="community-icon">◎</span>
+          <span class="mini-label">LEADERSHIP</span>
+          <h3>Resident Assistant</h3>
+          <p>
+            Supporting a residential community of 300+ students
+            through mentorship, inclusion, and thoughtful conflict resolution.
+          </p>
+        </article>
+
+        <article class="community-card reveal">
+          <span class="community-icon">↗</span>
+          <span class="mini-label">COMMUNITY</span>
+          <h3>National Society of Black Engineers</h3>
+          <p>
+            Serving as New England Zone Treasurer, helping steward
+            funding and partnerships that support engineering communities.
+          </p>
+        </article>
+
+        <article class="community-card reveal">
+          <span class="community-icon">✳</span>
+          <span class="mini-label">ACCESS</span>
+          <h3>CICS Community Outreach</h3>
+          <p>
+            Helping younger students discover computing through
+            outreach events and STEM engagement opportunities.
+          </p>
+        </article>
+      </div>
+
+      <div class="values-banner reveal">
+        <span class="mono accent">// MY NORTH STAR</span>
+        <h3>
+          “The most meaningful measure of technology isn't how
+          advanced it is. It's how much it improves someone's life.”
+        </h3>
+        <span>— THE PRINCIPLE I BUILD BY</span>
+      </div>
+    </section>
+
+    <!-- ======================================
+         PERSONAL INTERESTS
+    ====================================== -->
+    <section id="personal" class="section section-alt">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <span class="section-number">06 / OFF THE CLOCK</span>
+          <h2>Beyond the keyboard<span class="accent">.</span></h2>
+          <p>There's more to life than debugging code.</p>
+        </div>
+
+        <div class="personal-intro reveal">
+          <h3>A little more about me.</h3>
+          <p>
+            When I'm not coding, researching, or working on a new idea,
+            there's a good chance you'll find me playing sports,
+            discovering somewhere new, or enjoying a good story.
+            I love staying active, being competitive, and making
+            time for the things that make life fun.
+          </p>
+        </div>
+
+        <div class="interests-grid">
+          <article class="interest-card featured-interest reveal">
+            <span class="interest-icon">⛳</span>
+            <span class="mini-label">MY GAME</span>
+            <h3>Golf</h3>
+            <p>
+              One of my favorite sports. I'm a 10-handicap golfer,
+              always working on my swing and chasing a better round.
+            </p>
+            <div class="interest-stat">10 <span>HANDICAP</span></div>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-icon">🏊</span>
+            <h3>Swimming</h3>
+            <p>One of my favorite ways to stay active and challenge myself.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-icon">🏀</span>
+            <h3>Basketball</h3>
+            <p>Always up for a game, whether competitive or just for fun.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-icon">⚽</span>
+            <h3>Soccer</h3>
+            <p>A sport I enjoy playing and following.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-icon">📚</span>
+            <h3>Reading</h3>
+            <p>Exploring new perspectives, ideas, and stories through books.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-icon">🎮</span>
+            <h3>Video Games</h3>
+            <p>Gaming is one of my favorite ways to unwind and have fun.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-icon">🍽️</span>
+            <h3>Food</h3>
+            <p>I love eating, trying different cuisines, and finding great spots.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-icon">🎬</span>
+            <h3>Movies</h3>
+            <p>Whether it's a great plot or a fun watch, I enjoy a good movie.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-icon">✈️</span>
+            <h3>Traveling</h3>
+            <p>Discovering new places, cultures, and experiences whenever I can.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================
+         CONTACT
+    ====================================== -->
+    <section id="contact" class="section contact-section">
+      <div class="wrap contact-inner reveal">
+        <div class="contact-orb"></div>
+        <span class="section-number">07 / STAY IN TOUCH</span>
+
+        <h2>
+          Always curious<span class="accent">.</span>
+          <br>
+          <span class="gradient-text">Always connecting.</span>
+        </h2>
+
+        <p>
+          Whether you want to talk about technology, research,
+          an interesting idea, or even golf, I'd love to connect.
+        </p>
+
+        <a class="button primary" href="mailto:mena.ibeks@gmail.com">
+          Say hello <span>↗</span>
+        </a>
+
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/menaibeku/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/MenaIbeku" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="assets/Mena_Ibeku_Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#home">MI<span class="accent">.</span></a>
+      <p>Built with intention. Designed for impact.</p>
+      <span>© <span id="year"></span> MENA IBEKU</span>
+      <a href="#home" class="back-top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
